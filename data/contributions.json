@@ -1,18 +1,18 @@
 {
   "username": "Mr-Dark-debug",
-  "generated_at": "2026-11-28T00:00:00Z",
-  "as_of": "2026-11-28",
+  "generated_at": "2026-11-29T00:00:00Z",
+  "as_of": "2026-11-29",
   "range": {
-    "start": "2025-11-23",
-    "end": "2026-11-28"
+    "start": "2025-11-30",
+    "end": "2026-11-29"
   },
   "grid_range": {
-    "start": "2025-11-23",
-    "end": "2026-11-28"
+    "start": "2025-11-30",
+    "end": "2026-12-05"
   },
-  "total_contributions": 4111,
-  "active_days": 190,
-  "average_on_active_days": 21.6,
+  "total_contributions": 4090,
+  "active_days": 187,
+  "average_on_active_days": 21.9,
   "current_streak": {
     "length": 3,
     "start": "2026-11-26",
@@ -30,7 +30,7 @@
   "monthly_totals": [
     {
       "month": "2025-11",
-      "total": 22
+      "total": 0
     },
     {
       "month": "2025-12",
@@ -78,38 +78,10 @@
     },
     {
       "month": "2026-11",
-      "total": 199
+      "total": 200
     }
   ],
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 0
-    },
-    {
-      "date": "2025-11-24",
-      "count": 9
-    },
-    {
-      "date": "2025-11-25",
-      "count": 0
-    },
-    {
-      "date": "2025-11-26",
-      "count": 7
-    },
-    {
-      "date": "2025-11-27",
-      "count": 6
-    },
-    {
-      "date": "2025-11-28",
-      "count": 0
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0
-    },
     {
       "date": "2025-11-30",
       "count": 0
@@ -1564,7 +1536,35 @@
     },
     {
       "date": "2026-11-28",
-      "count": 18
+      "count": 19
+    },
+    {
+      "date": "2026-11-29",
+      "count": 0
+    },
+    {
+      "date": "2026-11-30",
+      "count": 0
+    },
+    {
+      "date": "2026-12-01",
+      "count": 0
+    },
+    {
+      "date": "2026-12-02",
+      "count": 0
+    },
+    {
+      "date": "2026-12-03",
+      "count": 0
+    },
+    {
+      "date": "2026-12-04",
+      "count": 0
+    },
+    {
+      "date": "2026-12-05",
+      "count": 0
     }
   ]
 }
