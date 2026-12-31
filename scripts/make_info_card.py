@@ -26,7 +26,7 @@ PROFILE_ROWS = (
     ("systems", "APIs · workers · Postgres · Docker"),
     ("study", "M.Sc. NLP · University of Trier"),
     ("previous", "AI/ML Backend Engineer · EnactOn"),
-    ("building", "Vidrial · PocketLLM · MugShot Studio"),
+    ("building", "Blorple · Vidrial · PocketLLM"),
     ("status", "Germany · open to AI engineering roles"),
 )
 
@@ -72,7 +72,7 @@ def render_info_card(static: bool = False) -> str:
     parts.extend(
         [
             '<path d="M24 441.5H466" stroke="#273240"/>',
-            f'<text x="24" y="458" fill="#607080" {font} font-size="9">verified profile · July 2026</text>',
+            f'<text x="24" y="458" fill="#607080" {font} font-size="9">verified profile · December 2026</text>',
             f'<text x="466" y="458" fill="#39d98a" text-anchor="end" {font} font-size="9">● available</text>',
             "</svg>",
         ]

@@ -17,10 +17,16 @@ I build AI products, NLP systems and backend infrastructure with Python, LLMs an
 
 ### `prashant@github:~$ ./projects.sh`
 
-**[Vidrial](https://github.com/Mr-Dark-debug/vid-story-prompt)** — AI-assisted video editor that turns authorised long-form media into reviewable edit plans, backed by Supabase and an external FFmpeg/Whisper worker.<br>
+**[Blorple](https://github.com/blorpleapp/blorple)** — Private AI chat app for Android that runs GGUF models on the phone, or connects to Ollama and OpenAI-compatible servers. No account, MIT licensed.<br>
+`Flutter · on-device LLMs · GGUF · Ollama · Android`
+
+**[SetFit reproduction](https://github.com/Mr-Dark-debug/setfit-reproduction)** — Independent reproduction of the few-shot learning paper: 88.61 ± 1.61% over ten seeds on CR against the paper’s 88.5 ± 1.9%, plus an audit of a learning-rate mismatch between the paper and the released v0.3 code.<br>
+`Python · PyTorch · sentence encoders · few-shot learning · evaluation`
+
+**[Vidrial](https://github.com/Mr-Dark-debug/vidrial)** — AI-assisted video editor that turns authorised long-form media into reviewable edit plans, backed by Supabase and an external FFmpeg/Whisper worker.<br>
 `AI workflows · TypeScript · Supabase · Cloudflare · FFmpeg`
 
-**[PocketLLM](https://github.com/PocketLLM/PocketLLM)** — Cross-platform LLM client with a Python/FastAPI backend, encrypted bring-your-own keys, multi-provider catalogues and local Ollama support.<br>
+**[PocketLLM](https://github.com/blorpleapp/PocketLLM)** — Cross-platform LLM client with a Python/FastAPI backend, encrypted bring-your-own keys, multi-provider catalogues and local Ollama support.<br>
 `Python · FastAPI · LLMs · Ollama · Flutter`
 
 **[LLM Linguistic Evaluation](https://github.com/Mr-Dark-debug/llm-pv-system)** — NLP research system for benchmarking phrasal-verb production across LLMs and measuring L2 learner avoidance.<br>
@@ -40,6 +46,6 @@ I build AI products, NLP systems and backend infrastructure with Python, LLMs an
 
 ### `prashant@github:~$ ./connect.sh`
 
-[Portfolio](https://prashant.sbs) · [LinkedIn](https://linkedin.com/in/mr-dark-debug) · [Technical blog](https://syntax-blogs.prashant.sbs) · [GitHub](https://github.com/Mr-Dark-debug)
+[Portfolio](https://prashant-aiml.vercel.app/en) · [LinkedIn](https://linkedin.com/in/mr-dark-debug) · [Technical blog](https://prashant-aiml.vercel.app/en/blog) · [GitHub](https://github.com/Mr-Dark-debug)
 
 </div>
